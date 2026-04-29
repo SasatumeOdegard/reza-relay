@@ -1,0 +1,7 @@
+{
+  "name": "reza-relay",
+  "version": "1.0.0",
+  "description": "reza-relay is a simple relay server for Nostr protocol.",
+  "private": true,
+  "license": "MIT"
+}
